@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Habit Tracker</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+
+<h1>Habit Tracker</h1>
+
+<div class="controls">
+  <input id="habitInput" placeholder="Habit name">
+  <button onclick="addHabit()">Add Habit</button>
+</div>
+
+<p id="countdown" class="countdown"></p>
+
+<div class="heatmap-wrapper">
+  <table id="habitTable"></table>
+</div>
+
+<div class="dashboard">
+  <div class="chart-box">
+    <h3>100-Day Consistency</h3>
+    <canvas id="consistencyChart"></canvas>
+    <p id="chartEmpty" class="empty-msg">No habits to show</p>
+  </div>
+
+  <div class="side-panel">
+    <h3>Habit Progress (till today)</h3>
+    <div id="habitProgress"></div>
+  </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>

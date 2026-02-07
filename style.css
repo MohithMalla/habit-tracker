@@ -1,0 +1,97 @@
+body {
+  font-family: Arial, sans-serif;
+  background: #f5f6f7;
+  padding: 20px;
+}
+
+h1 {
+  text-align: center;
+}
+
+.controls {
+  text-align: center;
+  margin-bottom: 10px;
+}
+
+.controls input {
+  padding: 8px;
+}
+
+button {
+  padding: 6px 10px;
+  background: #4CAF50;
+  color: white;
+  border: none;
+  cursor: pointer;
+}
+
+.countdown {
+  text-align: center;
+  font-weight: bold;
+}
+
+.heatmap-wrapper {
+  overflow-x: auto;
+  margin-bottom: 30px;
+}
+
+table {
+  border-collapse: collapse;
+  font-size: 12px;
+}
+
+th, td {
+  border: 1px solid #ccc;
+  width: 18px;
+  height: 18px;
+}
+
+th:first-child, td:first-child {
+  min-width: 200px;
+}
+
+.cell { cursor: pointer; }
+.done { background: #4CAF50; }
+.not-done { background: #e0e0e0; }
+.locked { background: #f1f1f1; cursor: not-allowed; }
+.today { outline: 2px solid #ff9800; }
+
+.dashboard {
+  display: grid;
+  grid-template-columns: 2fr 1fr;
+  gap: 20px;
+}
+
+.chart-box, .side-panel {
+  background: white;
+  padding: 15px;
+  border-radius: 6px;
+}
+
+.empty-msg {
+  text-align: center;
+  color: #777;
+  display: none;
+}
+
+.action-btn {
+  font-size: 11px;
+  padding: 2px 5px;
+  margin-left: 4px;
+  background: #e53935;
+}
+
+.progress-row {
+  margin-bottom: 12px;
+}
+
+.progress-bar {
+  height: 10px;
+  background: #ddd;
+  border-radius: 5px;
+}
+
+.progress-fill {
+  height: 100%;
+  background: #4CAF50;
+}
